@@ -1,0 +1,3 @@
+TaskId,Subject,CallType,ActivityDate,対象弁護士,旧WhatId,旧What_Name,旧AccountId,旧Account_Name,新WhatId,新BasicInfo_Name,確度,実行日時
+# 2026-12-06(JST)分 無人実行: 処理対象1件、自動紐付け0件、保留1件。WhatId更新は実行していないためロールバック対象なし。
+# 保留(手動紐付け対象): TaskId=00TQ800002WSW1YMAX / 福井康朝 / Inbound 0秒 / 現WhatId=0012j00000WQu9TAAT(Account:尾鷲 定伸) / 候補複数・通話不成立で判定不能
