@@ -1,0 +1,4 @@
+# Tobila call-relinker rollback CSVs contain confidential client/case data
+# (Salesforce TaskIds, client names, case names). Never commit to the repo;
+# they are stored in the firm's Google Drive and on local disk instead.
+tobila_rollback/
